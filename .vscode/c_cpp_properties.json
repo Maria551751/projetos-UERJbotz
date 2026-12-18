@@ -1,0 +1,19 @@
+{
+  "configurations": [
+    {
+      "name": "Arduino Uno",
+      "compilerPath": "C:/Users/maria/.platformio/packages/toolchain-atmelavr/bin/avr-g++.exe",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "${workspaceFolder}/aula1/desafio1/.pio/build/uno/**",
+        "C:/Users/maria/.platformio/packages/framework-arduino-avr/cores/arduino",
+        "C:/Users/maria/.platformio/packages/framework-arduino-avr/variants/standard",
+        "C:/Users/maria/.platformio/packages/toolchain-atmelavr/avr/include"
+      ],
+      "cStandard": "c11",
+      "cppStandard": "c++17",
+      "intelliSenseMode": "windows-gcc-x64"
+    }
+  ],
+  "version": 4
+}
